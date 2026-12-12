@@ -17,7 +17,7 @@
 
 The Chromium **preview** requires manual installation and updates. Opera and Vivaldi have not been verified.
 
-1. **Download** [adgone-chrome-edge-1.77.423.zip](https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/preview/adgone-chrome-edge-1.77.423.zip) and **unzip it** (right-click → *Extract All*). Put the folder somewhere it can stay, for example *Documents\AdGone*; the browser runs it from there.
+1. **Download** [adgone-chrome-edge-1.77.424.zip](https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/preview/adgone-chrome-edge-1.77.424.zip) and **unzip it** (right-click → *Extract All*). Put the folder somewhere it can stay, for example *Documents\AdGone*; the browser runs it from there.
 2. Open **`chrome://extensions`** (Edge: `edge://extensions`, Brave: `brave://extensions`).
 3. Turn on **Developer mode** (top right; in Edge it is on the left).
 4. Click **Load unpacked** and pick the unzipped folder (the one with `manifest.json` inside).
@@ -35,7 +35,7 @@ The preview does **not** update itself. When the store version is out, remove th
 
 Firefox can automatically install newer compatible signed releases when updates are enabled. In `about:addons`, use the gear menu and **Check for Updates**. Builds older than 1.77.418 need a one-time manual installation. If your current version is newer, keep it.
 
-**Developer Edition preview** · [Unsigned 1.77.423](https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/preview/adgone-firefox-1.77.423-unsigned.xpi) for existing unsigned development profiles only. Standard Firefox users should use the signed download above.
+**Developer Edition preview** · [Unsigned 1.77.424](https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/preview/adgone-firefox-1.77.424-unsigned.xpi) for existing unsigned development profiles only. Standard Firefox users should use the signed download above.
 
 
 ## Before you start
