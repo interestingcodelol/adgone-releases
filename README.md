@@ -5,7 +5,7 @@
 <h1 align="center">AdGone</h1>
 
 <p align="center">
-  <b>Blocks ads everywhere. Twitch ad breaks replaced with the live stream.</b><br>
+  <b>Block ads and keep watching Twitch when an ad-free live source is available.</b><br>
   No account · no tracking · runs on your computer
 </p>
 
@@ -15,7 +15,7 @@
 
 ## Chrome, Edge, Brave, Opera, Vivaldi
 
-The Chrome Web Store version is in review (a few days). Until then you can try the **preview**:
+The Chromium **preview** requires manual installation and updates. Opera and Vivaldi have not been verified.
 
 1. **Download** [adgone-chrome-edge-1.77.419.zip](https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/preview/adgone-chrome-edge-1.77.419.zip) and **unzip it** (right-click → *Extract All*). Put the folder somewhere it can stay, for example *Documents\AdGone*; the browser runs it from there.
 2. Open **`chrome://extensions`** (Edge: `edge://extensions`, Brave: `brave://extensions`).
@@ -28,13 +28,12 @@ The preview does **not** update itself. When the store version is out, remove th
 
 ## Firefox
 
-The signed version is in review at Mozilla. Regular Firefox only installs signed add-ons, so until then the **preview** needs **Firefox Developer Edition** (free, from Mozilla, installs next to normal Firefox):
+**[⬇ Download AdGone 1.77.420](https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/xpi/adgone-1.77.420.xpi)** (signed by Mozilla)
 
-1. Install [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) and open it.
-2. Type **`about:config`** in the address bar, accept the warning, search **`xpinstall.signatures.required`** and set it to **false** (double-click).
-3. **Download** [adgone-firefox-1.77.419-unsigned.xpi](https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/preview/adgone-firefox-1.77.419-unsigned.xpi) and drag it into the Developer Edition window. Click **Add**, then **Pin to toolbar**.
+1. Click the download link; Firefox asks to allow the install. Or drag the file into a Firefox window.
+2. Click **Add**, then **Pin to toolbar**.
 
-Once Mozilla signs AdGone, this install updates itself to the signed version with the next release. The setting from step 2 only affects Developer Edition; set it back to *true* if you remove AdGone.
+Firefox can automatically install newer compatible signed releases when updates are enabled. In `about:addons`, use the gear menu and **Check for Updates**. Builds older than 1.77.418 need a one-time manual installation. If your current version is newer, keep it.
 
 
 ## Before you start
@@ -46,7 +45,7 @@ Once Mozilla signs AdGone, this install updates itself to the signed version wit
 - **Twitch:** when an ad break starts, AdGone keeps playing the live stream from an ad-free source instead. If none is available, the player waits rather than showing the ad.
 - **Every other site, YouTube included:** ads, trackers and malware sites blocked with the standard filter lists.
 - **One switch per Twitch channel**, if you want to support a streamer with ads.
-- **Private:** no account, no telemetry. AdGone only talks to Twitch (for the ad-free stream) and, in Firefox, to the filter-list servers. [Privacy policy](PRIVACY.md).
+- **Privacy** · Diagnostics stay local. Firefox may check for extension and filter-list updates. Twitch playback uses anonymous playlist requests. [Privacy policy](PRIVACY.md).
 
 ## Source code and licence
 

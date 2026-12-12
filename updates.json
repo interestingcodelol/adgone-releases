@@ -1,0 +1,18 @@
+{
+  "addons": {
+    "{9030dc49-15f2-46a8-9a01-4f4c025f107c}": {
+      "updates": [
+        {
+          "version": "1.77.420",
+          "update_link": "https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/xpi/adgone-1.77.420.xpi",
+          "update_hash": "sha256:302705c9c29bc73a72b1df33b055d36155045378598435717ed94b989c443c03",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
