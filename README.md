@@ -28,14 +28,13 @@ The preview does **not** update itself. When the store version is out, remove th
 
 ## Firefox
 
-**[⬇ Download AdGone 1.77.420](https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/xpi/adgone-1.77.420.xpi)** (signed by Mozilla)
+**[⬇ Download AdGone 1.77.427](https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/xpi/adgone-1.77.427.xpi)** (signed by Mozilla)
 
 1. Click the download link; Firefox asks to allow the install. Or drag the file into a Firefox window.
 2. Click **Add**, then **Pin to toolbar**.
 
 Firefox can automatically install newer compatible signed releases when updates are enabled. In `about:addons`, use the gear menu and **Check for Updates**. Builds older than 1.77.418 need a one-time manual installation. If your current version is newer, keep it.
 
-**Developer Edition preview** · [Unsigned 1.77.427](https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/preview/adgone-firefox-1.77.427-unsigned.xpi) for existing unsigned development profiles only. Standard Firefox users should use the signed download above.
 
 
 ## Before you start

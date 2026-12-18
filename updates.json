@@ -11,6 +11,16 @@
               "strict_min_version": "140.0"
             }
           }
+        },
+        {
+          "version": "1.77.427",
+          "update_link": "https://raw.githubusercontent.com/interestingcodelol/adgone-releases/main/xpi/adgone-1.77.427.xpi",
+          "update_hash": "sha256:583dc39dcd61597e0d14565113ccb5cf0a6cd1b2de9a58c841df6c41a3fe0850",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "140.0"
+            }
+          }
         }
       ]
     }
